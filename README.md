@@ -1,7 +1,7 @@
 # 🎮 Vishva — Game QA & Security-Focused Software Tester
 
 **Location:** Ahmedabad, India (Open to Remote / Hybrid / Relocation)  
-**Connect:** [GitHub](https://github.com/supervishva2005-cloud) • [LinkedIn](#) • [Live Project: Kryptic Vision Hub](https://kryptic-vision-hub.onrender.com) • [Email](mailto:your.email@example.com)
+**Connect:** [GitHub](https://github.com/supervishva2005-cloud) • [LinkedIn](#) • [Live Project: Kryptic Vision Hub](https://kryptic-vision-hub.onrender.com) 
 
 ---
 
@@ -42,7 +42,7 @@ Led a 5-member team to build and deploy a full-stack cybersecurity and network-a
 
 ---
 
-## 🧩 Interactive Pathfinding & Logic Testing: Maze Adventure Run
+## 🧩 Interactive Pathfinding & Logic Testing: Town/Maze Adventure Run
 https://peach-julina-77.tiiny.site
 
 **Tech Stack:** HTML5 Canvas, JavaScript  

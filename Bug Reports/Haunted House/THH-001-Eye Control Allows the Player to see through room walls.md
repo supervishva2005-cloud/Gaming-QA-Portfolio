@@ -76,11 +76,7 @@ The behaviour was observed multiple times across approximately five days of game
 
 ## 9. Evidence
 
-**Evidence to be attached:**
-
-- Screenshot showing the normal eye-control view.
-- Screenshot showing visibility through the wall.
-- Gameplay recording demonstrating the issue.
+- in Evidence file 
 
 ---
 
